@@ -15,7 +15,7 @@ public class OrderController {
     }
 
     @PostMapping
-    public ResponseEntity<?> create(@RequestBody OrderRequest request) {
+    public ResponseEntity<?> ok(@RequestBody OrderRequest request) {
         try {
             Order order = service.checkout(
                     request.getCustomerId(),
